@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('../IMAGES/backgroung-img.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    background-color: rgba(255, 255, 255, 0.266);
+    background-blend-mode: luminosity;
+}
+
+.heading {
+    font-size: 100px;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hidden {
+    display: none;
+}
+
+#ab {
+    display: none;
+}
+
+#ab1 {
+    display: none;
+}
